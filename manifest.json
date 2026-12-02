@@ -1,0 +1,16 @@
+{
+  "name": "SSC Exam Result 27",
+  "short_name": "SSC Result 27",
+  "description": "SSC Result 2027 guide for Bangladesh students.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "images/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
